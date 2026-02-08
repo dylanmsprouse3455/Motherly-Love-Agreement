@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Project Agreement | Motherly Love</title>
+<meta name="description" content="Website Project Agreement for Motherly Love nonprofit organization.">
+
+<style>
+:root {
+  --primary: #0b3c5d;
+  --primary-dark: #082a42;
+  --accent: #d4a574;
+  --text: #1a1a1a;
+  --text-muted: #555;
+  --bg: #f6f7f9;
+  --white: #ffffff;
+  --border: #e1e5ea;
+  --success-bg: #ecfdf5;
+  --success-border: #a7f3d0;
+  --success-text: #065f46;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* ===== PAGE CONTAINER ===== */
+
+.page {
+  max-width: 900px;
+  margin: 60px auto;
+  background: var(--white);
+  padding: 60px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.06);
+}
+
+@media (max-width: 800px) {
+  .page {
+    padding: 32px 24px;
+    margin: 20px;
+    border-radius: 10px;
+  }
+}
+
+/* ===== HEADER ===== */
+
+.header {
+  border-bottom: 3px solid var(--primary);
+  padding-bottom: 24px;
+  margin-bottom: 40px;
+}
+
+.brand {
+  font-weight: 800;
+  font-size: 24px;
+  letter-spacing: 0.3px;
+  color: var(--primary);
+}
+
+.subtitle {
+  margin-top: 8px;
+  color: var(--text-muted);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* ===== TYPOGRAPHY ===== */
+
+h1 {
+  font-size: clamp(28px, 4vw, 36px);
+  margin: 0 0 20px 0;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 20px;
+  margin: 0 0 16px 0;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+h2::before {
+  content: '';
+  width: 4px;
+  height: 24px;
+  background: var(--accent);
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+p {
+  font-size: 15.5px;
+  line-height: 1.75;
+  margin: 0 0 14px;
+  color: var(--text);
+}
+
+.intro-text {
+  font-size: 17px;
+  color: var(--text-muted);
+  border-left: 3px solid var(--accent);
+  padding-left: 20px;
+  margin-bottom: 24px;
+}
+
+/* ===== LISTS ===== */
+
+ul {
+  padding-left: 0;
+  margin: 16px 0 20px;
+  list-style: none;
+}
+
+li {
+  margin-bottom: 10px;
+  font-size: 15px;
+  padding-left: 28px;
+  position: relative;
+  line-height: 1.6;
+}
+
+li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* ===== SECTIONS ===== */
+
+.section {
+  margin-bottom: 40px;
+  padding: 28px;
+  background: #fafbfc;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.section:hover {
+  border-color: #d0d5db;
+}
+
+/* ===== DIVIDER ===== */
+
+.divider {
+  height: 2px;
+  background: linear-gradient(to right, var(--primary), var(--accent));
+  margin: 48px 0;
+  border-radius: 2px;
+}
+
+/* ===== PRICING HIGHLIGHT ===== */
+
+.price-box {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: white;
+  padding: 24px 28px;
+  border-radius: 10px;
+  margin: 20px 0;
+  text-align: center;
+}
+
+.price-box .label {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 6px;
+}
+
+.price-box .amount {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.price-box .note {
+  font-size: 13px;
+  opacity: 0.85;
+  margin-top: 8px;
+}
+
+/* ===== FORM SECTION ===== */
+
+.form-section {
+  background: #f9fbfd;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 36px;
+  margin-top: 48px;
+}
+
+.form-section h2 {
+  margin-bottom: 24px;
+}
+
+label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.label-note {
+  font-weight: 400;
+  color: var(--text-muted);
+  font-size: 13px;
+  display: block;
+  margin-top: 4px;
+  line-height: 1.5;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid #cfd6dd;
+  font-size: 15px;
+  margin-bottom: 24px;
+  font-family: inherit;
+  background: var(--white);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(11, 60, 93, 0.1);
+}
+
+input::placeholder, textarea::placeholder {
+  color: #a0a8b0;
+}
+
+/* ===== CHECKBOX ===== */
+
+.checkbox-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 16px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.checkbox-group:hover {
+  border-color: var(--primary);
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  margin-top: 2px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.checkbox-group label {
+  margin: 0;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+/* ===== SUBMIT BUTTON ===== */
+
+.submit-row {
+  margin-top: 8px;
+}
+
+button {
+  background: var(--primary);
+  color: var(--white);
+  border: none;
+  padding: 16px 32px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(11, 60, 93, 0.3);
+}
+
+button:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 4px;
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ===== FOOTER NOTE ===== */
+
+.footer-note {
+  margin-top: 32px;
+  font-size: 13px;
+  color: var(--text-muted);
+  text-align: center;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+/* ===== SUCCESS MESSAGE ===== */
+
+.success {
+  display: none;
+  max-width: 600px;
+  margin: 100px auto;
+  padding: 60px 40px;
+  text-align: center;
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  background: var(--success-bg);
+  border: 2px solid var(--success-border);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+  font-size: 36px;
+}
+
+.success h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+  color: var(--success-text);
+  justify-content: center;
+}
+
+.success h2::before {
+  display: none;
+}
+
+.success p {
+  font-size: 17px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.success .next-steps {
+  margin-top: 32px;
+  padding: 24px;
+  background: #f8fafc;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.success .next-steps h3 {
+  font-size: 16px;
+  margin: 0 0 12px 0;
+  color: var(--text);
+}
+
+.success .next-steps p {
+  font-size: 14px;
+  margin: 8px 0;
+  color: var(--text-muted);
+}
+
+/* ===== PRINT STYLES ===== */
+
+@media print {
+  body {
+    background: white;
+  }
+  
+  .page {
+    box-shadow: none;
+    border: none;
+    margin: 0;
+    padding: 40px;
+  }
+  
+  .form-section, button {
+    display: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="page" id="formPage">
+
+  <div class="header">
+    <div class="brand">Motherly Love</div>
+    <div class="subtitle">Website Project Agreement</div>
+  </div>
+
+  <h1>Website Project Agreement</h1>
+
+  <p class="intro-text">
+    This agreement outlines the scope, expectations, pricing, and terms for the website project. 
+    The goal is clarity and transparency so both parties are fully aligned before moving forward.
+  </p>
+
+  <div class="divider"></div>
+
+  <div class="section">
+    <h2>Project Overview</h2>
+    <p>
+      This project involves the design and development of a website for a nonprofit
+      organization supporting mothers and families from pregnancy through childhood
+      (up to age 18).
+    </p>
+    <ul>
+      <li>Support for mothers at all stages — pregnancy, postpartum, parenting, grief, and loss</li>
+      <li>Educational and support-based resources</li>
+      <li>Clear navigation and structured information</li>
+      <li>A calm, safe, and grounding experience for first-time visitors</li>
+    </ul>
+    <p>
+      This is not a generic website and is not limited only to pregnancy-related content.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Scope & Content Requirements</h2>
+    <p>
+      To avoid delays, rework, or misunderstandings, each page must be clearly defined
+      before development begins. For each page, we need:
+    </p>
+    <ul>
+      <li>Required information and key messaging</li>
+      <li>Sections or categories to include</li>
+      <li>Any sub-pages or internal links</li>
+      <li>Specific wording, resources, or references</li>
+      <li>Image or media expectations</li>
+    </ul>
+    <p>
+      Content direction must come from the client as the subject-matter expert.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Planned Page Structure</h2>
+    <ul>
+      <li>Home</li>
+      <li>Resources</li>
+      <li>Programs</li>
+      <li>Get Involved</li>
+      <li>About</li>
+      <li>Contact / Reach Out</li>
+      <li>Additional pages as agreed upon</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Platform & Technology</h2>
+    <p>
+      This website is being built using custom HTML, CSS, and JavaScript rather than WordPress.
+      This approach offers:
+    </p>
+    <ul>
+      <li>Greater flexibility and cleaner structure</li>
+      <li>Faster iteration and fewer constraints</li>
+      <li>No dependency on plugins or themes</li>
+      <li>Better long-term scalability and performance</li>
+    </ul>
+    <p>
+      If WordPress is required in the future, the site would need to be restructured
+      and certain features may not be possible.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Pricing</h2>
+    <p>
+      For a project of this scope, typical market pricing ranges from $3,000 to $8,000+.
+    </p>
+    
+    <div class="price-box">
+      <div class="label">Agreed Project Total</div>
+      <div class="amount">$1,900</div>
+      <div class="note">Reduced rate offered in good faith</div>
+    </div>
+    
+    <p>
+      This pricing applies to the full project as defined by the agreed scope.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Payment Terms</h2>
+    <ul>
+      <li>50% deposit ($950) required to begin work</li>
+      <li>Remaining 50% due upon project completion</li>
+      <li>Payment confirms acknowledgment of this agreement</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Communication & Revisions</h2>
+    <ul>
+      <li>Pages will be reviewed one at a time for focused feedback</li>
+      <li>Feedback should be consolidated where  possible to streamline revisions</li>
+      <li>Major scope changes may affect pricing or timeline</li>
+      <li>Response time of 1–2 business days for questions or updates</li>
+    </ul>
+  </div>
+
+  <div class="divider"></div>
+
+  <form
+    action="https://formspree.io/f/mdalowdk"
+    method="POST"
+    class="form-section"
+    id="agreementForm"
+  >
+
+    <h2>Acknowledgment & Agreement</h2>
+
+    <label for="nameInput">
+      Your Name or Organization
+      <span class="label-note">Enter the name that should appear on this agreement</span>
+    </label>
+    <input type="text" name="name" id="nameInput" placeholder="e.g., Motherly Love Inc." required>
+
+    <label for="emailInput">
+      Email Address
+      <span class="label-note">We'll send a confirmation to this address</span>
+    </label>
+    <input type="email" name="email" id="emailInput" placeholder="you@example.com" required>
+
+    <div class="checkbox-group">
+      <input type="checkbox" id="agreeCheckbox" name="agreement" value="I acknowledge and agree to the Website Project Agreement" required>
+      <label for="agreeCheckbox">
+        I have read, understood, and agree to the terms outlined in this Website Project Agreement. 
+        I understand that the 50% deposit is required to begin work and that major scope changes 
+        may affect pricing or timeline.
+      </label>
+    </div>
+
+    <label for="notesInput">
+      Additional Notes <span style="font-weight:400;color:#888;">(optional)</span>
+      <span class="label-note">Any questions, clarifications, or comments you'd like to add</span>
+    </label>
+    <textarea name="notes" id="notesInput" placeholder="Any additional notes or questions..."></textarea>
+
+    <input type="hidden" name="form_type" value="Website Project Agreement - Motherly Love">
+    <input type="hidden" name="agreed_amount" value="$1,900">
+
+    <div class="submit-row">
+      <button type="submit" id="submitBtn">Submit Agreement</button>
+    </div>
+
+  </form>
+
+  <div class="footer-note">
+    This agreement is effective upon submission. A copy will be sent to your email for your records.
+  </div>
+
+</div>
+
+<!-- SUCCESS MESSAGE -->
+<div class="success" id="successMessage">
+  <div class="success-icon">✓</div>
+  <h2>Agreement Submitted</h2>
+  <p>Thank you for confirming the Website Project Agreement.</p>
+  
+ 
+</div>
+
+<script>
+const form = document.getElementById('agreementForm');
+const submitBtn = document.getElementById('submitBtn');
+const formPage = document.getElementById('formPage');
+const successMessage = document.getElementById('successMessage');
+
+form.addEventListener('submit', function(e) {
+  e.preventDefault();
+  
+  // Disable button and show loading state
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Submitting...';
+  
+  const formData = new FormData(form);
+  
+  // Add timestamp
+  formData.append('submitted_at', new Date().toLocaleString());
+  
+  fetch(form.action, {
+    method: 'POST',
+    body: formData,
+    headers: {
+      'Accept': 'application/json'
+    }
+  })
+  .then(response => {
+    if (response.ok) {
+      // Success - show confirmation
+      formPage.style.display = 'none';
+      successMessage.style.display = 'block';
+      
+      // Scroll to top
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      throw new Error('Submission failed');
+    }
+  })
+  .catch(error => {
+    // Error - reset button and show message
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Submit Agreement';
+    alert('Something went wrong. Please try again or contact us directly.');
+  });
+});
+
+// Print functionality (optional - add a print button if needed)
+function printAgreement() {
+  window.print();
+}
+</script>
+
+</body>
+</html>
